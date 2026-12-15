@@ -384,8 +384,11 @@ export const projects: Project[] = [
   }
 ];
 
+const folioProject = projects.find(({ id }) => id === 'folio');
+if (!folioProject) throw new Error('Missing Folio project data');
+
 export const folioDetail: FolioDetail = {
-  ...projects[0],
+  ...folioProject,
   overview:
     '개발자 포트폴리오를 객관적으로 점검받을 방법은 현직자 리뷰나 스터디 피드백 정도로 제한적이었고, 학생 입장에서는 "내 포트폴리오의 수준과 보완점"을 판단하기 어려웠습니다. 이 문제에서 출발해 PDF를 업로드하면 AI가 구조·기술 스택·서술 방식을 분석하고 구체적인 개선점을 제안하는 서비스 Folio를 기획·개발했습니다.',
   roles: [
