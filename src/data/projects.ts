@@ -57,6 +57,40 @@ export interface FolioDetail extends Project {
 
 export const projects: Project[] = [
   {
+    "id": "nanuk",
+    "title": "Nanuk",
+    "subtitle": "프론트 프로젝트를 위한 로컬 MySQL 백엔드 퀵스타터",
+    "description": "스키마 파일 하나로 MySQL 테이블과 로컬 CRUD API를 만들고, 프론트에서 바로 쓸 TypeScript 타입과 API 함수를 생성하는 CLI입니다. npm과 VS Code 확장으로 공개했습니다.",
+    "year": 2026,
+    "role": "기획 · 개발 · 배포",
+    "team": "개인 프로젝트",
+    "duration": "2026.11 ~ 진행 중",
+    "status": "wip",
+    "tech": [
+      "Node.js",
+      "TypeScript",
+      "NestJS",
+      "MySQL",
+      "VS Code Extension"
+    ],
+    "achievements": [
+      "nanuk-cli 0.10.0 npm 공개",
+      "VS Code 확장 0.1.1 공개"
+    ],
+    "links": {
+      "github": "https://github.com/jaeseong09/Nanuk",
+      "live": "https://www.npmjs.com/package/nanuk-cli"
+    },
+    "thumbnail": `${import.meta.env.BASE_URL}nanuk-detail.webp`,
+    "thumbnailSmall": `${import.meta.env.BASE_URL}nanuk-small.webp`,
+    "thumbnailWidth": 1600,
+    "thumbnailHeight": 533,
+    "thumbnailAlt": "Nanuk 로고 — 북극곰 얼굴과 Nanuk 글자",
+    "thumbnailCaption": "Nanuk 로고",
+    "featured": true,
+    "stateLabel": "개인 프로젝트 · 개발 중"
+  },
+  {
     "id": "folio",
     "title": "Folio",
     "subtitle": "AI 분석 기반 포트폴리오 컨설팅",
