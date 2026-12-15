@@ -13,6 +13,52 @@ export interface CaseStudyContent {
 }
 
 export const caseStudies: Record<string, CaseStudyContent> = {
+  nanuk: {
+    intro: '프론트 화면은 만들 수 있지만 백엔드 연결이 낯선 개발자를 위해 만든 CLI 도구입니다. 게시글 등록 버튼 하나를 붙이려 해도 MySQL 접속 설정, CRUD 라우트, 프론트 요청 함수를 매번 직접 작성해야 했던 경험에서 시작했습니다. schema.nanuk 파일에 테이블을 적으면 테이블 생성, 로컬 CRUD API 실행, TypeScript 타입과 API 함수 생성까지 이어집니다. CLI 안내와 오류 메시지는 모두 한국어로 제공합니다.',
+    contributions: [
+      '아이디어 기획부터 CLI 구현, npm 배포, 문서 작성까지 혼자 진행했습니다.',
+      'init·doctor·create-db·create-table·dev·generate 명령으로 설정부터 프론트 연결까지의 흐름을 나눴습니다.',
+      'doctor 명령에서 누락된 설정, 잘못된 포트, 인증 실패, 없는 DB, 연결 거부를 구분해 한국어로 안내하고 실패 시 종료 코드 1을 반환하도록 했습니다.',
+      'NestJS 기반 로컬 CRUD 서버와 스키마에 맞는 TypeScript 타입·createClient SDK 생성 기능을 구현했습니다.',
+      'schema.nanuk 문법 강조와 파일 아이콘을 제공하는 VS Code 확장을 만들어 공개했습니다.',
+    ],
+    problems: [
+      {
+        title: '연결 실패 원인을 사용자가 이해할 수 있게',
+        problem: 'MySQL 연결이 실패해도 영문 에러 코드만 보여서 초보자는 무엇을 고쳐야 할지 알기 어려웠습니다. 포트 검사에서 NaN이나 3306abc 같은 값이 통과하는 문제도 있었습니다.',
+        solution: '필수 설정 누락은 연결 전에 한꺼번에 안내하고, 포트는 Number 변환 후 정수·범위 검사를 하도록 바꿨습니다. 인증 실패·없는 DB·연결 거부·시간 초과를 구분한 한국어 메시지를 추가했습니다.',
+        result: '잘못된 설정 9가지 경우에서 모두 안내 후 종료 코드 1로 끝나는 것을 실제 실행으로 확인했습니다.',
+      },
+      {
+        title: '생성한 SDK를 프론트 프로젝트에 계속 맞추기',
+        problem: 'SDK를 CLI 실행 폴더에 만든 뒤 프론트로 복사해야 했고, 다시 생성하면 예전에 복사한 파일을 따로 갱신해야 했습니다.',
+        solution: 'SDK 출력 폴더를 한 번 지정하면 nanuk.config.json에 저장하고 다음 generate부터 같은 위치에 생성하도록 바꿨습니다.',
+        result: '프론트 폴더 안에서 바로 import해 쓰는 흐름으로 정리했습니다.',
+      },
+      {
+        title: '외부 피드백으로 한계를 문서에 명확히',
+        problem: 'Reddit에 공개한 뒤, 생성 타입이 실제 DB 기준인지와 테이블 구조를 바꿀 때 마이그레이션을 하는지에 대한 질문을 받았습니다.',
+        solution: '소스를 다시 확인해 타입은 schema.nanuk 기준이고 직접 바꾼 DB 구조는 감지하지 않는다는 점, 마이그레이션과 자동 재생성은 하지 않는다는 점을 README에 명시했습니다.',
+        result: '사용자가 도구를 고르기 전에 한계를 알 수 있게 했고, DB·스키마 불일치 진단과 테이블 변경 흐름을 다음 개선 후보로 정리했습니다.',
+      },
+    ],
+    results: [
+      'nanuk-cli를 npm에 공개해 0.10.0까지 배포했고, VS Code 확장 0.1.1을 공개했습니다.',
+      '처음 써 보는 사람도 다음에 무엇을 하면 되는지 알 수 있어야 한다는 기준으로 명령과 안내 문구를 다듬었습니다.',
+      '기능을 늘리기보다 대상 사용자와 핵심 문제를 먼저 정하는 것이 중요하다는 것을 배웠습니다. Directus를 직접 사용해 보며 Nanuk만의 방향을 비교했습니다.',
+    ],
+    next: [
+      '실제 MySQL 테이블과 schema.nanuk의 차이를 읽기 전용으로 진단하는 기능을 검토하고 있습니다.',
+      '데이터를 잃지 않는 기존 테이블 변경 흐름과, 저장한 데이터를 내 화면에서 바로 확인하는 로컬 관리 화면을 다음 단계로 준비하고 있습니다.',
+    ],
+    evidence: [
+      { label: 'Nanuk 코드', url: 'https://github.com/jaeseong09/Nanuk' },
+      { label: 'npm 패키지', url: 'https://www.npmjs.com/package/nanuk-cli' },
+      { label: 'VS Code 확장', url: 'https://marketplace.visualstudio.com/items?itemName=jaeseong09.nanuk-vscode' },
+      { label: '한국어 사용 가이드', url: 'https://github.com/jaeseong09/Nanuk/blob/main/docs/guide.ko.md' },
+      { label: '개발 기록', url: 'https://github.com/jaeseong09/Nanuk/blob/main/DEVELOPMENT_LOG.md' },
+    ],
+  },
   folio: {
     intro: folioDetail.overview,
     contributions: [],
