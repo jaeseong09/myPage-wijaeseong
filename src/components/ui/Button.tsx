@@ -15,7 +15,7 @@ type ButtonProps = ButtonAsButton | ButtonAsAnchor;
 
 export function Button({ children, variant = 'primary', as, ...rest }: ButtonProps) {
   const base =
-    'inline-flex items-center gap-2 text-[13px] font-[500] tracking-wider transition-all duration-200 cursor-pointer select-none';
+    'inline-flex items-center gap-2 text-[length:calc(13px*var(--ui-scale))] font-[500] tracking-wider transition-all duration-200 cursor-pointer select-none';
 
   const styles: CSSProperties =
     variant === 'primary'

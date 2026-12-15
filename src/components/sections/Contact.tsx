@@ -70,7 +70,7 @@ export function Contact() {
             {...anim(0.05)}
             className="editorial-h1"
             style={{
-              fontSize: 'clamp(42px, 6.6vw, 96px)',
+              fontSize: 'clamp(calc(42px * var(--ui-scale)), 6.6vw, calc(96px * var(--ui-scale)))',
               letterSpacing: '-0.035em',
             }}
           >
@@ -97,7 +97,7 @@ export function Contact() {
               <span
                 className="min-w-0 font-[300] tracking-[-0.025em] leading-[1.2]"
                 style={{
-                  fontSize: 'clamp(26px, 4.5vw, 54px)',
+                  fontSize: 'clamp(calc(26px * var(--ui-scale)), 4.5vw, calc(54px * var(--ui-scale)))',
                   borderBottom: '1px solid var(--border-default)',
                   paddingBottom: '6px',
                   wordBreak: 'keep-all',
@@ -107,7 +107,7 @@ export function Contact() {
                 {profile.email.split('@')[0]}<wbr />@{profile.email.split('@')[1]}
               </span>
             </button>
-            <div className="flex flex-wrap items-center gap-x-3 gap-y-2 font-mono text-[14px] tracking-[0.12em] uppercase">
+            <div className="flex flex-wrap items-center gap-x-3 gap-y-2 font-mono text-[length:calc(14px*var(--ui-scale))] tracking-[0.12em] uppercase">
               <button
                 onClick={handleCopy}
                 className="inline-flex items-center gap-2 max-w-full pb-0.5 transition-colors duration-200"
@@ -169,13 +169,13 @@ export function Contact() {
                 }}
               >
                 <span
-                  className="col-start-1 row-start-1 font-mono text-[12px] tracking-[0.2em] uppercase"
+                  className="col-start-1 row-start-1 font-mono text-[length:calc(12px*var(--ui-scale))] tracking-[0.2em] uppercase"
                   style={{ color: 'var(--text-subtle)' }}
                 >
                   {label}
                 </span>
                 <span
-                  className="col-start-1 row-start-2 md:col-start-2 md:row-start-1 min-w-0 text-[17px] md:text-[19px] font-mono"
+                  className="col-start-1 row-start-2 md:col-start-2 md:row-start-1 min-w-0 text-[length:calc(17px*var(--ui-scale))] md:text-[length:calc(19px*var(--ui-scale))] font-mono"
                   style={{ color: 'inherit', overflowWrap: 'anywhere' }}
                 >
                   {display}

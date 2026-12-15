@@ -21,7 +21,7 @@ export function Badge({ children, variant = 'default' }: BadgeProps) {
 
   return (
     <span
-      className="inline-block font-mono text-[10px] tracking-widest px-2 py-0.5 uppercase"
+      className="inline-block font-mono text-[length:calc(10px*var(--ui-scale))] tracking-widest px-2 py-0.5 uppercase"
       style={styles}
     >
       {children}

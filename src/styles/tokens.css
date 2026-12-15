@@ -58,8 +58,12 @@
   --section-pad-y: clamp(96px, 12vw, 160px);
   --section-pad-y-tight: clamp(64px, 8vw, 112px);
 
+  /* Wide-screen scale — 큰 모니터에서 폭과 글자를 함께 키운다.
+     1680px 미만 화면은 지금과 똑같이 보인다(배율 1). */
+  --ui-scale: 1;
+
   /* Container */
-  --container-max: 1180px;
+  --container-max: calc(1180px * var(--ui-scale));
   --container-pad-x: clamp(24px, 4vw, 48px);
 
   /* Reading measure */
@@ -69,3 +73,7 @@
   --ease-default: cubic-bezier(0.4, 0, 0.2, 1);
   --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
 }
+
+@media (min-width: 1680px) { :root { --ui-scale: 1.12; } }
+@media (min-width: 1920px) { :root { --ui-scale: 1.25; } }
+@media (min-width: 2400px) { :root { --ui-scale: 1.45; } }
