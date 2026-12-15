@@ -29,13 +29,13 @@ function SkillItem({
       >
         <div className="flex items-center gap-5 flex-1 min-w-0">
           <span
-            className="font-mono text-[12px] tracking-[0.28em] shrink-0"
+            className="font-mono text-[length:calc(12px*var(--ui-scale))] tracking-[0.28em] shrink-0"
             style={{ color: 'var(--text-subtle)' }}
           >
             {String(index + 1).padStart(2, '0')}
           </span>
           <span
-            className="min-w-0 text-[18px] leading-[1.5] font-[400] transition-colors duration-300 break-words"
+            className="min-w-0 text-[length:calc(18px*var(--ui-scale))] leading-[1.5] font-[400] transition-colors duration-300 break-words"
             style={{
               color: isSelected ? 'var(--text-primary)' : 'var(--text-secondary)',
             }}
@@ -69,7 +69,7 @@ function SkillItem({
               {skill.detail.map((item, i) => (
                 <li
                   key={i}
-                  className="text-[16px] md:text-[17px] leading-[1.75] flex gap-2"
+                  className="text-[length:calc(16px*var(--ui-scale))] md:text-[length:calc(17px*var(--ui-scale))] leading-[1.75] flex gap-2"
                   style={{ color: 'var(--text-muted)' }}
                 >
                   <span className="shrink-0 mt-[0.45em]" style={{ color: 'var(--text-subtle)' }}>—</span>
@@ -141,7 +141,7 @@ export function Skills() {
                 <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2 pb-4">
                   <div className="flex items-baseline gap-3 min-w-0">
                     <span
-                      className="font-mono text-[12px] tracking-[0.3em] shrink-0"
+                      className="font-mono text-[length:calc(12px*var(--ui-scale))] tracking-[0.3em] shrink-0"
                       style={{ color: 'var(--text-subtle)' }}
                     >
                       {String(catIdx + 1).padStart(2, '0')}
@@ -150,14 +150,14 @@ export function Skills() {
                       className="min-w-0 font-[400] tracking-[-0.01em]"
                       style={{
                         color: 'var(--text-primary)',
-                        fontSize: '20px',
+                        fontSize: 'calc(20px * var(--ui-scale))',
                       }}
                     >
                       {cat.label}
                     </p>
                   </div>
                   <span
-                    className="font-mono text-[12px] tracking-widest shrink-0"
+                    className="font-mono text-[length:calc(12px*var(--ui-scale))] tracking-widest shrink-0"
                     style={{ color: 'var(--text-subtle)' }}
                   >
                     {String(cat.skills.length).padStart(2, '0')} items
@@ -188,7 +188,7 @@ export function Skills() {
           initial={reducedMotion ? false : { opacity: 0 }}
           animate={isVisible ? { opacity: 1 } : {}}
           transition={{ duration: 0.5, delay: 0.4 }}
-          className="font-mono text-[14px] leading-[1.7] mt-16 measure-prose"
+          className="font-mono text-[length:calc(14px*var(--ui-scale))] leading-[1.7] mt-16 measure-prose"
           style={{ color: 'var(--text-muted)' }}
         >
           ── 클릭하면 각 도구에 대한 작업 방식을 펼쳐볼 수 있습니다.

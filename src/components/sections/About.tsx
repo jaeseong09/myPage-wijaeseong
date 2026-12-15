@@ -46,7 +46,7 @@ export function About() {
           <motion.div {...anim(0.15)} className="flex flex-col gap-3">
             <p className="section-label">Bio</p>
             <p
-              className="font-mono text-[14px] leading-[1.6]"
+              className="font-mono text-[length:calc(14px*var(--ui-scale))] leading-[1.6]"
               style={{ color: 'var(--text-muted)' }}
             >
               {profile.tagline}
@@ -57,7 +57,7 @@ export function About() {
 
           <motion.p
             {...anim(0.2)}
-            className="text-[18px] md:text-[20px] leading-[1.85] whitespace-pre-line measure-prose"
+            className="text-[length:calc(18px*var(--ui-scale))] md:text-[length:calc(20px*var(--ui-scale))] leading-[1.85] whitespace-pre-line measure-prose"
             style={{ color: 'var(--text-secondary)' }}
           >
             {profile.about}
@@ -85,7 +85,7 @@ export function About() {
               }}
             >
               <span
-                className="font-mono text-[12px] tracking-[0.3em]"
+                className="font-mono text-[length:calc(12px*var(--ui-scale))] tracking-[0.3em]"
                 style={{ color: 'var(--text-subtle)' }}
               >
                 {String(idx + 1).padStart(2, '0')} / {String(STATS.length).padStart(2, '0')}
@@ -97,15 +97,15 @@ export function About() {
                     color: 'var(--text-primary)',
                     fontSize:
                       idx === 0
-                        ? 'clamp(42px, 5.6vw, 76px)'
-                        : 'clamp(30px, 3.8vw, 54px)',
+                        ? 'clamp(calc(42px * var(--ui-scale)), 5.6vw, calc(76px * var(--ui-scale)))'
+                        : 'clamp(calc(30px * var(--ui-scale)), 3.8vw, calc(54px * var(--ui-scale)))',
                     letterSpacing: '-0.045em',
                   }}
                 >
                   {stat.value}
                 </div>
                 <div
-                  className="text-[15px] leading-[1.6]"
+                  className="text-[length:calc(15px*var(--ui-scale))] leading-[1.6]"
                   style={{ color: 'var(--text-muted)' }}
                 >
                   {stat.label}

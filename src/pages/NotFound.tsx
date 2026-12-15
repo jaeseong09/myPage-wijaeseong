@@ -15,7 +15,7 @@ export function NotFound() {
         className="flex flex-col items-center gap-8 text-center"
       >
         <span
-          className="font-mono text-[10px] tracking-[0.4em] uppercase"
+          className="font-mono text-[length:calc(10px*var(--ui-scale))] tracking-[0.4em] uppercase"
           style={{ color: 'var(--text-subtle)' }}
         >
           ── 404
@@ -23,13 +23,13 @@ export function NotFound() {
 
         <h1
           className="editorial-h1"
-          style={{ fontSize: 'clamp(72px, 18vw, 200px)', lineHeight: 1 }}
+          style={{ fontSize: 'clamp(calc(72px * var(--ui-scale)), 18vw, calc(200px * var(--ui-scale)))', lineHeight: 1 }}
         >
           404
         </h1>
 
         <p
-          className="text-[14px] leading-[1.7]"
+          className="text-[length:calc(14px*var(--ui-scale))] leading-[1.7]"
           style={{ color: 'var(--text-muted)', maxWidth: '36ch' }}
         >
           요청하신 페이지를 찾을 수 없습니다.

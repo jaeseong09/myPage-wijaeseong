@@ -21,13 +21,13 @@
 }
 
 .hero-lede {
-  font-size: clamp(18px, 1.5vw, 21px);
+  font-size: clamp(calc(18px * var(--ui-scale)), 1.5vw, calc(21px * var(--ui-scale)));
   line-height: 1.65;
   word-break: keep-all;
 }
 
 .hero-description {
-  font-size: 18px;
+  font-size: calc(18px * var(--ui-scale));
   line-height: 1.75;
   word-break: keep-all;
   overflow-wrap: break-word;
@@ -48,7 +48,7 @@
 
   .hero-lede,
   .hero-description {
-    font-size: 16px;
+    font-size: calc(16px * var(--ui-scale));
   }
 
 }

@@ -54,11 +54,11 @@ export function Navbar() {
           : '1px solid transparent',
       }}
     >
-      <nav className="max-w-6xl mx-auto px-6 lg:px-12 h-16 flex items-center justify-between">
+      <nav className="max-w-[calc(72rem*var(--ui-scale))] mx-auto px-6 lg:px-12 h-16 flex items-center justify-between">
         <Link
           to="/"
           onClick={() => setMenuOpen(false)}
-          className="group inline-flex items-center gap-2 font-mono text-[11px] tracking-[0.28em] uppercase transition-colors duration-200 hover:text-[var(--text-primary)]"
+          className="group inline-flex items-center gap-2 font-mono text-[length:calc(11px*var(--ui-scale))] tracking-[0.28em] uppercase transition-colors duration-200 hover:text-[var(--text-primary)]"
           style={{ color: 'var(--text-secondary)' }}
         >
           <span
@@ -75,7 +75,7 @@ export function Navbar() {
           {NAV_ITEMS.map((item, idx) => (
             <li key={item.label} className="flex items-center gap-2">
               <span
-                className="font-mono text-[10px]"
+                className="font-mono text-[length:calc(10px*var(--ui-scale))]"
                 style={{ color: 'var(--text-subtle)' }}
               >
                 {String(idx + 1).padStart(2, '0')}
@@ -83,7 +83,7 @@ export function Navbar() {
               {isHome ? (
                 <button
                   onClick={() => handleNavClick(item.href)}
-                  className="text-[12px] tracking-wider transition-colors duration-200 cursor-pointer"
+                  className="text-[length:calc(12px*var(--ui-scale))] tracking-wider transition-colors duration-200 cursor-pointer"
                   style={{ color: 'var(--text-muted)' }}
                   onMouseEnter={(e) =>
                     ((e.target as HTMLElement).style.color = 'var(--text-primary)')
@@ -97,7 +97,7 @@ export function Navbar() {
               ) : (
                 <Link
                   to={{ pathname: '/', hash: item.href }}
-                  className="text-[12px] tracking-wider transition-colors duration-200"
+                  className="text-[length:calc(12px*var(--ui-scale))] tracking-wider transition-colors duration-200"
                   style={{ color: 'var(--text-muted)' }}
                 >
                   {item.label}

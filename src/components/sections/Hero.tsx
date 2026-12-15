@@ -31,7 +31,7 @@ export function Hero() {
         style={{ paddingTop: 'calc(var(--space-4xl) + 16px)' }}
       >
         <div
-          className="flex items-center justify-between font-mono text-[10px] tracking-[0.28em] uppercase"
+          className="flex items-center justify-between font-mono text-[length:calc(10px*var(--ui-scale))] tracking-[0.28em] uppercase"
           style={{ color: 'var(--text-subtle)' }}
         >
           <span>Portfolio · Index 2026</span>
@@ -63,7 +63,7 @@ export function Hero() {
           <h1
             className="editorial-h1"
             style={{
-              fontSize: 'clamp(34px, 7.6vw, 104px)',
+              fontSize: 'clamp(calc(34px * var(--ui-scale)), 7.6vw, calc(104px * var(--ui-scale)))',
               minHeight: '2.16em',
             }}
           >
@@ -100,7 +100,7 @@ export function Hero() {
               {profile.heroSubtitle}
             </p>
 
-            <div className="flex flex-col gap-1 font-mono text-[11px] tracking-wider md:text-right">
+            <div className="flex flex-col gap-1 font-mono text-[length:calc(11px*var(--ui-scale))] tracking-wider md:text-right">
               <span style={{ color: 'var(--text-subtle)' }}>Based in</span>
               <span style={{ color: 'var(--text-secondary)' }}>Gyeongbuk · Pohang</span>
             </div>
@@ -167,7 +167,7 @@ export function Hero() {
         style={{ paddingBottom: 'var(--space-xl)' }}
       >
         <div
-          className="flex items-end justify-between font-mono text-[10px] tracking-[0.3em] pt-5"
+          className="flex items-end justify-between font-mono text-[length:calc(10px*var(--ui-scale))] tracking-[0.3em] pt-5"
           style={{
             color: 'var(--text-subtle)',
             borderTop: '1px solid var(--border-subtle)',
