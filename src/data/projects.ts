@@ -106,6 +106,7 @@ export const projects: Project[] = [
       "TypeScript"
     ],
     "achievements": [
+      "메가존클라우드 인턴십으로 연결",
       "SW 성장기업 육성지원사업 과제 선정",
       "JunctionX Korea 2026 파트너사 부스"
     ],
