@@ -139,9 +139,9 @@ export const caseStudies: Record<string, CaseStudyContent> = {
     evidence: [{ label: '정책 상세 화면', url: 'https://github.com/Run-a-B/run-a-b/blob/main/apps/run-a-b-fe/src/pages/PolicyDetail.tsx' }, { label: '리포트 화면', url: 'https://github.com/Run-a-B/run-a-b/blob/main/apps/run-a-b-fe/src/pages/ReportDetail.tsx' }],
   },
   'chi-go': {
-    intro: '파크골프 기록을 음성으로 남기는 앱을 주제로 진행하는 캡스톤입니다. 기획 문서와 디자인 자료를 준비해 개발을 진행하고 있으며, 현재 메인 화면까지 구현한 단계입니다. 협력 기관의 요구를 팀의 설계와 일정에 연결하고 있습니다.',
-    contributions: ['React Native·Expo·TypeScript 초기 환경 설정에 참여하고 메인 화면을 구현했습니다.', '협력 기관과 구장 선택 방식, 로그인, QR 초대 요구를 논의했습니다.', '화면·DB·작업 일정에 반영할 변경 사항을 주간일지로 기록했습니다.'],
-    problems: [{ title: '팀의 예상과 실제 요구의 차이', problem: '팀이 생각한 구장 선택 방식과 협력 기관이 기대한 사용 흐름이 달랐습니다.', solution: '회의에서 요구사항을 확인하고 화면·데이터 구조·작업 일정의 변경 계획을 정리했습니다.', result: '기능을 구현하기 전에 실제 사용 맥락을 함께 확인하는 경험을 쌓았습니다.' }],
+    intro: 'CH소프트와의 산학연계로 과제를 받아, 파크골프 기록을 음성으로 남기는 앱을 만드는 캡스톤입니다. 기획 문서와 디자인 자료를 준비해 개발을 진행하고 있으며, 현재 메인 화면까지 구현한 단계입니다. CH소프트의 요구를 팀의 설계와 일정에 연결하고 있습니다.',
+    contributions: ['React Native·Expo·TypeScript 초기 환경 설정에 참여하고 메인 화면을 구현했습니다.', 'CH소프트와 구장 선택 방식, 로그인, QR 초대 요구를 논의했습니다.', '화면·DB·작업 일정에 반영할 변경 사항을 주간일지로 기록했습니다.'],
+    problems: [{ title: '팀의 예상과 실제 요구의 차이', problem: '팀이 생각한 구장 선택 방식과 CH소프트가 기대한 사용 흐름이 달랐습니다.', solution: '회의에서 요구사항을 확인하고 화면·데이터 구조·작업 일정의 변경 계획을 정리했습니다.', result: '기능을 구현하기 전에 실제 사용 맥락을 함께 확인하는 경험을 쌓았습니다.' }],
     results: ['메인 화면을 구현했으며, 기획 문서·디자인 자료와 주간일지를 통해 요구사항 조율 과정을 정리하고 있습니다.'],
     next: ['합의한 사용 흐름과 음성 기록 기능을 구체화하는 단계입니다.'],
     evidence: [{ label: '초기 환경 설정 일지', url: 'https://github.com/chi-go-GBSW/journal/blob/main/jaeseong09/week2/README.md' }, { label: '요구사항 조율 일지', url: 'https://github.com/chi-go-GBSW/journal/blob/main/jaeseong09/week4/README.md' }],

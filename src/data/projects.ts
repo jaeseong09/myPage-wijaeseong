@@ -243,11 +243,11 @@ export const projects: Project[] = [
   {
     "id": "chi-go",
     "title": "chi-go",
-    "subtitle": "파크골프 음성 기록 앱 캡스톤",
-    "description": "기획 문서와 디자인 자료를 바탕으로 메인 화면까지 구현한 캡스톤입니다. 협력 기관과 요구사항을 조율하며 후속 기능을 개발하고 있습니다.",
+    "subtitle": "CH소프트 산학연계 파크골프 음성 기록 앱",
+    "description": "CH소프트와의 산학연계로 과제를 받아 진행하는 캡스톤입니다. 기획 문서와 디자인 자료를 바탕으로 메인 화면까지 구현했고, CH소프트와 요구사항을 조율하며 후속 기능을 개발하고 있습니다.",
     "year": 2026,
     "role": "프론트엔드 · 요구사항 조율 참여",
-    "team": "팀 캡스톤",
+    "team": "팀 캡스톤 · CH소프트 산학연계",
     "duration": "2026.08 ~ 현재",
     "status": "wip",
     "tech": [
@@ -255,13 +255,15 @@ export const projects: Project[] = [
       "Expo",
       "TypeScript"
     ],
-    "achievements": [],
+    "achievements": [
+      "CH소프트 산학연계 과제"
+    ],
     "links": {
       "github": "https://github.com/chi-go-GBSW/journal/tree/main/jaeseong09"
     },
     "thumbnail": "",
     "featured": false,
-    "stateLabel": "캡스톤 진행 중"
+    "stateLabel": "산학연계 캡스톤 진행 중"
   },
   {
     "id": "gbsw-conn",
