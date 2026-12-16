@@ -74,8 +74,9 @@ export const projects: Project[] = [
       "VS Code Extension"
     ],
     "achievements": [
-      "nanuk-cli 0.10.0 npm 공개",
-      "VS Code 확장 0.1.1 공개"
+      "npm 누적 다운로드 3,197회 (2026.12.14 기준)",
+      "GitHub Star 17개",
+      "자동 테스트 201개 통과"
     ],
     "links": {
       "github": "https://github.com/jaeseong09/Nanuk",
@@ -89,6 +90,38 @@ export const projects: Project[] = [
     "thumbnailCaption": "Nanuk 로고",
     "featured": true,
     "stateLabel": "개인 프로젝트 · 개발 중"
+  },
+  {
+    "id": "core",
+    "title": "CORE",
+    "subtitle": "GPU 자원 신청과 승인을 연결하는 서비스",
+    "description": "사용자·관리자의 GPU 자원 신청·승인 UI 프로토타입을 만들고, 팀의 작업 범위와 인터페이스를 정리했습니다.",
+    "year": 2026,
+    "role": "팀 리드 · 프론트엔드 전담",
+    "team": "5명 (FE · BE · 인프라 · AI)",
+    "duration": "2026.06 ~ 현재",
+    "status": "wip",
+    "tech": [
+      "React",
+      "TypeScript"
+    ],
+    "achievements": [
+      "SW 성장기업 육성지원사업 과제 선정",
+      "JunctionX Korea 2026 파트너사 부스"
+    ],
+    "links": {
+      "github": "https://github.com/core-AIforAll/demo",
+      "blog": "https://blog.naver.com/cadoim/224387934310",
+      "article": "https://zdnet.co.kr/view/?no=20261006170907"
+    },
+    "thumbnail": `${import.meta.env.BASE_URL}core-wide-detail.webp`,
+    "thumbnailSmall": `${import.meta.env.BASE_URL}core-wide-small.webp`,
+    "thumbnailWidth": 1600,
+    "thumbnailHeight": 900,
+    "thumbnailAlt": "CORE 소개 포스터 — 모두를 위한 AI, AI 기반 GPU 인프라 플랫폼",
+    "thumbnailCaption": "CORE 프로젝트 소개 포스터",
+    "featured": true,
+    "stateLabel": "프로토타입 · 개발 중"
   },
   {
     "id": "folio",
@@ -153,38 +186,6 @@ export const projects: Project[] = [
     "thumbnailCaption": "Phishing Defense 프로젝트 로고",
     "featured": true,
     "stateLabel": "해커톤 결과물"
-  },
-  {
-    "id": "core",
-    "title": "CORE",
-    "subtitle": "GPU 자원 신청과 승인을 연결하는 서비스",
-    "description": "사용자·관리자의 GPU 자원 신청·승인 UI 프로토타입을 만들고, 팀의 작업 범위와 인터페이스를 정리했습니다.",
-    "year": 2026,
-    "role": "팀 리드 · 프론트엔드 전담",
-    "team": "5명 (FE · BE · 인프라 · AI)",
-    "duration": "2026.06 ~ 현재",
-    "status": "wip",
-    "tech": [
-      "React",
-      "TypeScript"
-    ],
-    "achievements": [
-      "SW 성장기업 육성지원사업 과제 선정",
-      "JunctionX Korea 2026 파트너사 부스"
-    ],
-    "links": {
-      "github": "https://github.com/core-AIforAll/demo",
-      "blog": "https://blog.naver.com/cadoim/224387934310",
-      "article": "https://zdnet.co.kr/view/?no=20261006170907"
-    },
-    "thumbnail": `${import.meta.env.BASE_URL}core-wide-detail.webp`,
-    "thumbnailSmall": `${import.meta.env.BASE_URL}core-wide-small.webp`,
-    "thumbnailWidth": 1600,
-    "thumbnailHeight": 900,
-    "thumbnailAlt": "CORE 소개 포스터 — 모두를 위한 AI, AI 기반 GPU 인프라 플랫폼",
-    "thumbnailCaption": "CORE 프로젝트 소개 포스터",
-    "featured": true,
-    "stateLabel": "프로토타입 · 개발 중"
   },
   {
     "id": "camplog",
@@ -270,7 +271,7 @@ export const projects: Project[] = [
     "role": "권한 · 신고 · 상태 처리 수정",
     "team": "팀 프로젝트",
     "duration": "2026",
-    "status": "wip",
+    "status": "hidden",
     "tech": [
       "Next.js",
       "TypeScript"
@@ -316,7 +317,7 @@ export const projects: Project[] = [
     "role": "프론트엔드 전담",
     "team": "5명 (FE 1 · BE 1 · 디자인 2 · PM 1)",
     "duration": "2025.09.01 ~ 2025.12.10",
-    "status": "shipped",
+    "status": "hidden",
     "tech": [
       "React",
       "JavaScript",
@@ -343,7 +344,7 @@ export const projects: Project[] = [
     "role": "프론트엔드",
     "team": "개인 프로젝트",
     "duration": "2025.09",
-    "status": "shipped",
+    "status": "hidden",
     "tech": [
       "HTML",
       "CSS",
@@ -368,7 +369,7 @@ export const projects: Project[] = [
     "role": "팀 프로젝트 참여",
     "team": "3명 (FE 2 · BE 1)",
     "duration": "2025.09.05 ~ 2025.11.18",
-    "status": "shipped",
+    "status": "hidden",
     "tech": [
       "HTML",
       "JavaScript",
