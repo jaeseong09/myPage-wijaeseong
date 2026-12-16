@@ -9,7 +9,7 @@ export function CaseStudy() {
   const { id } = useParams();
   const project = projects.find((entry) => entry.id === id);
   const content = project ? caseStudies[project.id] : undefined;
-  if (!project || !content) return <NotFound />;
+  if (!project || project.status === 'hidden' || !content) return <NotFound />;
 
   const links = [
     { label: '언론 보도', url: project.links.article },
