@@ -293,7 +293,7 @@ export const projects: Project[] = [
     "role": "프론트엔드 UI 개발",
     "team": "개인 프로젝트",
     "duration": "2026.05.05 ~ 현재",
-    "status": "wip",
+    "status": "hidden",
     "tech": [
       "Next.js",
       "TypeScript",
