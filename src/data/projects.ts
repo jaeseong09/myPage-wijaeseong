@@ -165,7 +165,7 @@ export const projects: Project[] = [
     "year": 2026,
     "role": "웹 API 연동 · 모바일 음성 흐름 수정",
     "team": "팀 프로젝트",
-    "duration": "2026",
+    "duration": "2026.07",
     "status": "shipped",
     "tech": [
       "React",
