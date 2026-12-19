@@ -9,6 +9,7 @@ export interface Achievement {
 }
 
 export const achievements: Achievement[] = [
+  { emoji: '🏆', title: 'SW 인재양성 우수상', year: 2026, date: '2026.12' },
   { emoji: '🎓', title: '경원장학재단 제7기 장학생', year: 2026, date: '2026.11', description: '장학생 선발 · 제732호' },
   { emoji: '🏆', title: '경북 SWgo 해커톤 최우수상', year: 2026, date: '2026.07', project: 'Phishing Defense', description: '팀 수상 · 피싱 예방 훈련 서비스 개발', source: 'https://blog.naver.com/cadoim/224348927029' },
   { emoji: '🥉', title: '포트폴리오 발표 대회 동상', year: 2026, date: '2026.06', description: '프로젝트의 기획 의도와 담당 역할을 정리하고 발표', source: 'https://blog.naver.com/cadoim/224315557933' },
