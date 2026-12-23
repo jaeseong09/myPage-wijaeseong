@@ -415,12 +415,12 @@ export const folioDetail: FolioDetail = {
       ],
     },
     {
-      title: 'JWT 기반 인증 + Redux 전역 상태 설계',
+      title: 'Redux 전역 로그인 상태 관리',
       problem:
-        '로그인 상태를 각 페이지에서 개별적으로 localStorage를 읽어 판단하면, 토큰 만료·로그아웃 시 UI가 일관되게 갱신되지 않는 문제가 있었습니다.',
+        '로그인 상태를 각 페이지에서 따로 판단하면, 로그아웃했을 때 화면마다 갱신이 어긋나는 문제가 있었습니다.',
       solution: [
-        'Redux Toolkit으로 loginSlice를 만들어 login·logout·setLogin 액션을 통일하고, 앱 시작 시 토큰 유무로 전역 로그인 상태를 초기화했습니다.',
-        '수동 로그아웃에는 토큰 제거와 Redux 상태 갱신을 연결했습니다. 마이페이지의 401·403 응답에는 토큰을 제거하고 로그인 페이지로 이동하도록 처리했습니다.',
+        'Redux Toolkit으로 loginSlice를 만들어 login·logout·setLogin 액션을 하나로 모았습니다.',
+        '로그아웃 시 Redux 상태를 갱신해 로그인 여부를 쓰는 화면이 함께 바뀌도록 연결했습니다.',
       ],
     },
     {
