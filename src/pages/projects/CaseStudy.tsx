@@ -76,6 +76,7 @@ export function CaseStudy() {
         </section>
       )}
       <section className="case-section"><p className="section-label">05 / References</p><div><h2>코드와 기록</h2><div className="case-links flex-col items-start">{content.evidence.map((link) => <a key={link.url} href={link.url} target="_blank" rel="noopener noreferrer">{link.label}<ArrowUpRight size={14} /></a>)}</div></div></section>
+      <p className="case-ai-note mb-10 text-[length:calc(15px*var(--ui-scale))]" style={{ color: 'var(--text-secondary)' }}>이 페이지의 프로젝트 설명은 AI로 초안을 정리했고, 직접 검토하며 고치고 있습니다.</p>
       <Link to={{ pathname: '/', hash: '#projects' }} className="case-back"><ArrowLeft size={16} /> 프로젝트 목록으로 돌아가기</Link>
     </main>
   );

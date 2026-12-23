@@ -185,7 +185,7 @@ export const projects: Project[] = [
     "thumbnailHeight": 1322,
     "thumbnailAlt": "Phishing Defense 프로젝트 로고",
     "thumbnailCaption": "Phishing Defense 프로젝트 로고",
-    "featured": true,
+    "featured": false,
     "stateLabel": "해커톤 결과물"
   },
   {
@@ -215,7 +215,7 @@ export const projects: Project[] = [
     "thumbnailSmall": `${import.meta.env.BASE_URL}camplog-small.webp`,
     "thumbnailWidth": 1600,
     "thumbnailHeight": 1039,
-    "featured": true,
+    "featured": false,
     "stateLabel": "개인 프로젝트 · 시연 가능"
   },
   {
