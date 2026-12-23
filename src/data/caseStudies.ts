@@ -57,7 +57,6 @@ export const caseStudies: Record<string, CaseStudyContent> = {
       { label: 'npm 패키지', url: 'https://www.npmjs.com/package/nanuk-cli' },
       { label: 'VS Code 확장', url: 'https://marketplace.visualstudio.com/items?itemName=jaeseong09.nanuk-vscode' },
       { label: '한국어 사용 가이드', url: 'https://github.com/jaeseong09/Nanuk/blob/main/docs/guide.ko.md' },
-      { label: '개발 기록', url: 'https://github.com/jaeseong09/Nanuk/blob/main/DEVELOPMENT_LOG.md' },
     ],
   },
   folio: {
